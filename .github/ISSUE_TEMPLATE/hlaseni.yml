@@ -1,13 +1,13 @@
-name: Hlášení chyby / nápad
-description: Nahlaste chybu nebo navrhněte vylepšení
+name: Hlášení chyby / nápad – Jídelní deník
+description: Nahlaste chybu nebo navrhněte vylepšení (Report a bug or suggest an improvement)
 body:
   - type: textarea
     id: popis
     attributes:
-      label: Co se stalo nebo co navrhujete
+      label: Co se stalo nebo co navrhujete (What happened or what do you suggest)
     validations:
       required: true
   - type: input
     id: verze
     attributes:
-      label: Verze aplikace a zařízení (např. iPhone 15, iOS 19)
+      label: Verze aplikace a zařízení, např. iPhone 15, iOS 19 (App version and device)
